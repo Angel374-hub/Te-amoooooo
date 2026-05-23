@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Melany ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Great+Vibes&family=Montserrat:wght@400;600&display=swap');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url('https://i.redd.it/mxzab9vh50qd1.jpeg') no-repeat center center/cover;
+            overflow: hidden;
+            padding: 20px;
+            position: relative;
+        }
+
+        /* Efecto de fondo desenfocado detrás de la tarjeta */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: inherit;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            z-index: 0;
+        }
+
+        /* Contenedor principal estilo tarjeta */
+        .card {
+            background: rgba(235, 235, 235, 0.92);
+            width: 100%;
+            max-width: 360px;
+            min-height: 580px;
+            border-radius: 40px;
+            padding: 35px 25px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), inset 0 0 0 2px rgba(255, 255, 255, 0.4);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            transition: all 0.5s ease;
+        }
+
+        /* Icono de Corazón Superior con latido doble real */
+        .heart-icon {
+            background: #ffffff;
+            width: 70px;
+            height: 70px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 10px 20px rgba(255, 75, 110, 0.15);
+            font-size: 32px;
+            color: #ff3355;
+            animation: pulseReal 1.2s infinite ease-in-out;
+        }
+
+        @keyframes pulseReal {
+            0% { transform: scale(1); }
+            14% { transform: scale(1.12); }
+            28% { transform: scale(1); }
+            42% { transform: scale(1.12); }
+            70% { transform: scale(1); }
+        }
+
+        /* Tipografías y Textos */
+        .title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.5rem;
+            color: #e62a54;
+            line-height: 1.1;
+            font-weight: bold;
+        }
+
+        .proposal-text {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.2rem;
+            color: #bd1e43;
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .subtext {
+            font-family: 'Caveat', cursive;
+            font-size: 1.8rem;
+            color: #4a1521;
+            margin: 15px 0;
+            line-height: 1.3;
+        }
+
+        .signature {
+            font-family: 'Courier New', Courier, monospace;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.85rem;
+            color: #8c6870;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        /* Contenedor de Botones Alineados */
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            width: 100%;
+            height: 60px;
+            margin-top: 20px;
+            position: relative;
+        }
+
+        .btn {
+            padding: 12px 35px;
+            border: none;
+            border-radius: 20px;
+            font-family: 'Great Vibes', cursive;
+            font-size: 1.8rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Animación de brillo infinito para el botón SÍ */
+        .btn-si {
+            background: linear-gradient(135deg, #ff6085, #ff3355);
+            color: white;
+            z-index: 2;
+            transition: transform 0.2s;
+        }
+        
+        .btn-si:hover {
+            transform: scale(1.05);
+        }
+
+        .btn-si::after {
+            content: '';
+            position: absolute;
+            top: -50%; left: -60%;
+            width: 30%; height: 200%;
+            background: rgba(255, 255, 255, 0.4);
+            transform: rotate(30deg);
+            animation: shine 3s infinite ease-in-out;
+        }
+
+        @keyframes shine {
+            0% { left: -60%; }
+            15% { left: 140%; }
+            100% { left: 140%; }
+        }
+
+        .btn-no {
+            background: linear-gradient(135deg, #ff7597, #ff4e74);
+            color: white;
+            z-index: 3;
+            transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .btn-more {
+            background: linear-gradient(135deg, #ff527b, #ff7597);
+            color: white;
+            text-decoration: none;
+            padding: 12px 45px;
+            border-radius: 20px;
+            font-family: 'Great Vibes', cursive;
+            font-size: 1.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 8px 20px rgba(255, 65, 107, 0.3);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-more:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(255, 65, 107, 0.4);
+        }
+
+        /* Clases de transición para las pantallas */
+        .fade-out {
+            opacity: 0;
+            transform: scale(0.9);
+            pointer-events: none;
+        }
+
+        .fade-in {
+            animation: enterScreen 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        @keyframes enterScreen {
+            from { opacity: 0; transform: scale(0.9) translateY(10px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        /* Estilos para las partículas de corazones del éxito */
+        .heart-particle {
+            position: absolute;
+            color: #ff3355;
+            font-size: 24px;
+            pointer-events: none;
+            z-index: 999;
+            animation: floatHeart 3s linear forwards;
+        }
+
+        @keyframes floatHeart {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg) scale(0.6);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="heart-icon" id="main-heart">❤️</div>
+
+        <!-- Agrupamos en contenedores limpios para controlar la opacidad y transición -->
+        <div id="pantalla-pregunta" style="width: 100%; display: flex; flex-direction: column; justify-content: space-around; min-height: 400px; transition: all 0.4s ease;">
+            <h2 class="proposal-text">¿Te quieres<br>casar<br>conmigo?</h2>
+            
+            <div class="btn-container">
+                <button class="btn btn-si" id="btn-si">¡Sí!</button>
+                <button class="btn btn-no" id="btn-no">No</button>
+            </div>
+        </div>
+
+        <div id="pantalla-exito" class="hidden" style="width: 100%; display: flex; flex-direction: column; justify-content: space-around; min-height: 400px;">
+            <h1 class="title">Melany</h1>
+            <p class="subtext" style="font-size: 2.2rem; font-weight: bold; margin-bottom: 0;">Sabía que dirías que sí 😜❤️</p>
+            
+            <p class="subtext">Te amo, gracias por existir y compartir tu vida conmigo</p>
+            
+            <a href="https://gifft.me/es/o/s/twgbv4r0npxw4ubepk18ibwy" class="btn-more" target="_blank">
+                🔗 Ver más
+            </a>
+            
+            <div class="signature">Con cariño,<br>Angel</div>
+        </div>
+    </div>
+
+    <script>
+        const btnNo = document.getElementById('btn-no');
+        const btnSi = document.getElementById('btn-si');
+        const pantallaPregunta = document.getElementById('pantalla-pregunta');
+        const pantallaExito = document.getElementById('pantalla-exito');
+        const mainHeart = document.getElementById('main-heart');
+
+        function moverBotonNo() {
+            const maxX = 120; 
+            const maxY = 200; 
+
+            const randomX = (Math.random() - 0.5) * 2 * maxX;
+            const randomY = (Math.random() - 0.5) * 2 * maxY;
+
+            btnNo.style.transform = `translate(${randomX}px, ${randomY}px)`;
+        }
+
+        btnNo.addEventListener('mouseenter', moverBotonNo);
+        btnNo.addEventListener('touchstart', function(e) {
+            e.preventDefault(); 
+            moverBotonNo();
+        });
+
+        // Función para crear lluvia de corazones al aceptar
+        function lanzarCorazones() {
+            const corazones = ['❤️', '💖', '💝', '💕', '✨'];
+            for(let i = 0; i < 35; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.classList.add('heart-particle');
+                    heart.innerText = corazones[Math.floor(Math.random() * corazones.length)];
+                    
+                    // Posición horizontal aleatoria en toda la pantalla
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.top = '100vh';
+                    // Velocidad y tamaño aleatorio para dar profundidad
+                    heart.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                    heart.style.fontSize = (Math.random() * 15 + 15) + 'px';
+                    
+                    document.body.appendChild(heart);
+                    
+                    // Limpieza del elemento del DOM al terminar la animación
+                    setTimeout(() => heart.remove(), 4000);
+                }, i * 60);
+            }
+        }
+
+        btnSi.addEventListener('click', () => {
+            // Aceleramos el latido del corazón principal como emoción
+            mainHeart.style.animationDuration = '0.4s';
+            
+            // Efecto de salida suave para la pregunta
+            pantallaPregunta.classList.add('fade-out');
+            
+            setTimeout(() => {
+                pantallaPregunta.classList.add('hidden');
+                pantallaExito.classList.remove('hidden');
+                pantallaExito.classList.add('fade-in');
+                
+                // ¡Efecto de celebración!
+                lanzarCorazones();
+            }, 400); // Espera que termine el fade-out
+        });
+    </script>
+</body>
+</html>
